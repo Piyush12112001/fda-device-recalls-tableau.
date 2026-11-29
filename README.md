@@ -2,7 +2,7 @@
 
 Interactive Tableau Public dashboard on FDA Class I medical device recalls, 2012-2026.
 
-**Live dashboard:** [PASTE YOUR LINK HERE]
+**Live dashboard:** https://public.tableau.com/app/profile/piyush.sharma4723/viz/FDAClassIDeviceRecalls/Dashboard1
 
 ## Question
 What are the most common reasons for Class I recalls, and how do recalls change by year and by firm?
