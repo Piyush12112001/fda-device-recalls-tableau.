@@ -2,6 +2,7 @@
 
 Interactive Tableau Public dashboard on FDA Class I medical device recalls, 2012-2026.
 
+![Dashboard](dashboard.png)
 **Live dashboard:** https://public.tableau.com/app/profile/piyush.sharma4723/viz/FDAClassIDeviceRecalls/Dashboard1
 
 ## Question
